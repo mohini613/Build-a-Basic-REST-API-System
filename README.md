@@ -1,6 +1,32 @@
 # Smart Kiosk Order & Queue Management API
 
+**GitHub Repository:** [Build-a-Basic-REST-API-System](https://github.com/mohini613/Build-a-Basic-REST-API-System)
+
 A production-grade REST API backend built with Node.js, Express, and PostgreSQL — simulating the backend infrastructure of a self-service retail kiosk system.
+
+---
+
+## 🚀 How to Run (Quick Start)
+
+### 1. Configure the Environment
+Create a `.env` file from the provided template:
+```bash
+cp .env.example .env
+```
+
+### 2. Install Dependencies & Start the Server
+```bash
+npm install
+npm run dev
+```
+*Note: Database migrations run automatically on startup. If it is the first time running, all tables will be created and seeded automatically.*
+
+### 3. Run Automated Tests
+```bash
+npm test
+```
+
+---
 
 **Key Features:**
 - **JWT-based Authentication** with role-based access (Admin / Staff).
@@ -66,52 +92,7 @@ smart-kiosk-api/
 └── postman_collection.json    # Importable Postman tests
 ```
 
----
 
-## Getting Started
-
-### 1. Prerequisites
-- **Node.js** (v18+)
-- **PostgreSQL** database running on host or Docker.
-
-### 2. Database Configuration
-By default, the database is configured to connect to PostgreSQL container running at `localhost:5433` (externally mapped from 5432).
-
-### 3. Setup Environment
-Create a `.env` file from the example:
-```bash
-cp .env.example .env
-```
-Default config variables:
-```env
-PORT=3000
-NODE_ENV=development
-DB_HOST=localhost
-DB_PORT=5433
-DB_USER=genc_user
-DB_PASSWORD=genc_secret
-DB_NAME=smart_kiosk_db
-JWT_SECRET=super_secret_kiosk_key_123!
-JWT_EXPIRES_IN=24h
-ORDER_EXPIRY_MINUTES=5
-```
-
-### 4. Install Dependencies & Start Server
-Install NPM packages:
-```bash
-npm install
-```
-Start server in development mode (with nodemon):
-```bash
-npm run dev
-```
-*Note: Database migrations run automatically on startup. If it is the first time running, tables will be created and seed data (admin, staff, counters, and menu items) will be populated.*
-
-### 5. Running Automated Tests
-Run integration tests using Jest:
-```bash
-npm test
-```
 
 ---
 
